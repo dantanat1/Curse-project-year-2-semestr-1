@@ -1,0 +1,4 @@
+build/
+*.user
+scene.txt
+scene.txt.tmp
